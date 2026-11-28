@@ -1,0 +1,39 @@
+# derived data and outputs: never commit (dataset licenses)
+*.pkl
+*.npz
+*.pth
+*.pt
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+landmarks/
+caches/
+features/
+manifests/
+runs/
+results/
+figures/
+data/
+fps_*.json
+*.partial
+
+# model files downloaded by the user
+*.task
+*.caffemodel
+deploy.prototxt
+*.dat
+*.hdf5
+
+# python
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+
+# local
+.vscode/
+.idea/
+.DS_Store
+*.log

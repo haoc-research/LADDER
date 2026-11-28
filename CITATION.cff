@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the paper below."
+title: "LADDER: Landmark-Only Lip-Sync Deepfake Detection Across Generators and Languages"
+type: software
+license: MIT
+authors:
+  - family-names: Chen
+    given-names: Hao
+    email: haoc.research@gmail.com
+  - family-names: Xu
+    given-names: Junnan
+keywords:
+  - deepfake detection
+  - lip-sync
+  - facial landmarks
+identifiers:
+  - type: doi
+    value: 10.48550/arXiv.2604.16808
+    description: arXiv preprint
+preferred-citation:
+  type: article
+  title: "LADDER: Landmark-Only Lip-Sync Deepfake Detection Across Generators and Languages"
+  authors:
+    - family-names: Chen
+      given-names: Hao
+    - family-names: Xu
+      given-names: Junnan
+  journal: "arXiv preprint arXiv:2604.16808"
+  year: 2026
+  doi: 10.48550/arXiv.2604.16808
+  url: "https://arxiv.org/abs/2604.16808"
+  notes: "Accepted to the WACV 2027 Workshops (SynRDinBAS)"

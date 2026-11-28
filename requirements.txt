@@ -1,0 +1,12 @@
+# versions used for the paper
+mediapipe==0.10.33
+numpy==2.2.6
+scipy==1.17.1
+scikit-learn==1.8.0
+torch==2.11.0          # for a CUDA build, install torch first from https://pytorch.org
+opencv-python==4.13.0.*
+matplotlib==3.10.8
+
+# optional
+# timm             # baselines/train_xception_meso.py (Xception)
+# face-alignment   # scripts/analysis/fan_check.py
